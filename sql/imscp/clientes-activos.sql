@@ -1,5 +1,5 @@
 -- Inventario de un panel i-MSCP: email del cliente y dominio, solo dominios activos.
--- Es la consulta que generó panel2..5.csv (en el NAS, Sistemas/imscp/; no van al repo: datos personales).
+-- El resultado lleva emails de clientes: no guardarlo en el repo.
 USE imscp;
 
 SELECT a.email, d.domain_name

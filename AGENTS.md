@@ -21,8 +21,8 @@ shellcheck -x scripts/*.sh                             # lint (lo mismo que el C
 - `sql/imscp/`, `sql/ispconfig/`: consultas de inventario y la que genera las llamadas a `migrar-bd.sh`.
 - `legacy/migracion-original/`: los scripts tal como se usaron (con los fallos que corrigen los de `scripts/`).
 - `legacy/imscp-mantenimiento/`: scripts de mantenimiento de los paneles i-MSCP, tal cual; sin lint.
-- Los CSV de inventario (`panel2..5.csv`, emails de clientes) no van al repo: en el NAS,
-  `Sistemas/imscp/`. `*.csv` está en `.gitignore`.
+- Los CSV de inventario que genera `sql/imscp/clientes-activos.sql` llevan emails de clientes: no van
+  al repo (`*.csv` en `.gitignore`). Los de 2023 se borraron del NAS el 07/12/2026.
 
 ## Workflows
 - `pr-title-lint.yml`, `secret-scan.yml` (gitleaks) y `lint-bash.yml` (shellcheck de `scripts/`): repo público
