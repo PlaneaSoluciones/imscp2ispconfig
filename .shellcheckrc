@@ -1,0 +1,3 @@
+# Las variables de los comandos ssh se expanden en local a propósito
+disable=SC2029
+source-path=SCRIPTDIR

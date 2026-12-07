@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+logs/
+dist/
+__pycache__/
+.venv/
+node_modules/
+*.csv
