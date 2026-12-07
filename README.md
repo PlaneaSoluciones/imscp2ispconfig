@@ -30,8 +30,8 @@ Procedimiento completo en la wiki interna (BookStack, página 666).
 | `legacy/migracion-original/` | Los scripts tal como se usaron en 2023, con hosts, usuario y rutas cambiados por variables (`$ISP_SSH_USER`, `$ISP_DOMINIO`) o marcadores (`__USUARIO__`) |
 | `legacy/imscp-mantenimiento/` | Scripts de mantenimiento de los paneles i-MSCP (watchdog de Apache, detector de malware, purga de la cola de Postfix, versiones de WordPress, copias), sin más cambios que el email y el host, que van por variables (`AVISOS_EMAIL`, `PANEL_HOST`) |
 
-Los inventarios generados (`panel2..5.csv`) contienen emails de clientes y no van al repo: están en el
-NAS, en `Sistemas/imscp/`.
+Los inventarios que genera `clientes-activos.sql` contienen emails de clientes y no van al repo
+(`*.csv` está en `.gitignore`).
 
 ## Uso
 
